@@ -2,7 +2,7 @@
 
 ## Description
 
-This is a Dockerized weather application that uses the Open-Meteo API to fetch and display weather data for a given location.  
+This is a Dockerized weather application created using vite react that uses the Open-Meteo API to fetch and display weather data for a given location.  
 The app is fully containerized, so it can run anywhere Docker is installed.
 
 ## How to Run
